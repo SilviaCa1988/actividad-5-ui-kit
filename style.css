@@ -1,0 +1,195 @@
+
+/* VARIABLES DE COLORES */
+:root {
+    --primario: #26734D;
+    --secundario: #E8B04A;
+    --exito: #2E9D62;
+    --error: #D94343;
+    --advertencia: #F0A52B;
+    --fondo: #F4F8F5;
+    --texto: #26352C;
+}
+
+/* CONFIGURACION GENERAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* ENCABEZADO */
+.encabezado {
+    background-color: var(--primario);
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.encabezado h1 {
+    margin-bottom: 8px;
+}
+
+/* CONTENEDOR */
+.contenedor {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* SECCIONES */
+.bienvenida,
+.seccion {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.seccion h2,
+.bienvenida h2 {
+    color: var(--primario);
+    margin-bottom: 15px;
+}
+
+/* BOTONES */
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primario {
+    background-color: var(--primario);
+    color: white;
+}
+
+.btn-secundario {
+    background-color: var(--secundario);
+    color: #26352C;
+}
+
+.btn-peligro {
+    background-color: var(--error);
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.btn:focus,
+input:focus,
+select:focus {
+    outline: 3px solid #78A9E6;
+    outline-offset: 2px;
+}
+
+/* FORMULARIOS */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #B8C9BD;
+    border-radius: 7px;
+    font-size: 15px;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+/* TARJETAS */
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #E0E8E2;
+    border-radius: 12px;
+    padding: 22px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.animal-icono {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: var(--primario);
+    margin-bottom: 10px;
+}
+
+/* ALERTAS Y ETIQUETAS */
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    color: white;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.badge-alta {
+    background-color: var(--error);
+}
+
+.badge-media {
+    background-color: var(--advertencia);
+    color: #26352C;
+}
+
+.badge-baja {
+    background-color: var(--exito);
+}
+
+/* PIE DE PAGINA */
+.pie {
+    background-color: var(--primario);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* DISEÑO ADAPTABLE */
+@media (max-width: 600px) {
+    .contenedor {
+        width: 95%;
+    }
+
+    .seccion,
+    .bienvenida {
+        padding: 18px;
+    }
+
+    .btn {
+        width: 100%;
+        margin: 5px 0;
+    }
+}

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Rescate y Adopción Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <h1>Rescate y Adopción Animal</h1>
+        <p>Ayudamos a encontrar un hogar para cada animal</p>
+    </header>
+
+    <main class="contenedor">
+
+        <section class="bienvenida">
+            <h2>Bienvenidos a nuestro sistema</h2>
+            <p>Registra animales rescatados y conoce sus necesidades.</p>
+        </section>
+
+        <section class="seccion">
+            <h2>Botones del sistema</h2>
+            <button class="btn btn-primario">Registrar animal</button>
+            <button class="btn btn-secundario">Ver información</button>
+            <button class="btn btn-peligro">Eliminar registro</button>
+        </section>
+
+        <section class="seccion">
+            <h2>Formulario de registro</h2>
+
+            <form>
+                <label for="nombre">Nombre del animal:</label>
+                <input type="text" id="nombre" placeholder="Ingrese el nombre">
+
+                <label for="tipo">Tipo de animal:</label>
+                <select id="tipo">
+                    <option value="">Seleccione una opción</option>
+                    <option>Perro</option>
+                    <option>Gato</option>
+                </select>
+
+                <label for="estado">Estado del animal:</label>
+                <select id="estado">
+                    <option>Rescatado</option>
+                    <option>En adopción</option>
+                    <option>Adoptado</option>
+                </select>
+            </form>
+        </section>
+
+        <section class="seccion">
+            <h2>Animales registrados</h2>
+
+            <div class="tarjetas">
+
+                <article class="card">
+                    <div class="animal-icono">🐶</div>
+                    <h3>Max</h3>
+                    <p><strong>Tipo:</strong> Perro</p>
+                    <p><strong>Estado:</strong> En adopción</p>
+                    <span class="badge badge-alta">Urgencia alta</span>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icono">🐱</div>
+                    <h3>Luna</h3>
+                    <p><strong>Tipo:</strong> Gato</p>
+                    <p><strong>Estado:</strong> Rescatada</p>
+                    <span class="badge badge-media">Urgencia media</span>
+                </article>
+
+                <article class="card">
+                    <div class="animal-icono">🐕</div>
+                    <h3>Rocky</h3>
+                    <p><strong>Tipo:</strong> Perro</p>
+                    <p><strong>Estado:</strong> Adoptado</p>
+                    <span class="badge badge-baja">Urgencia baja</span>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <p>Proyecto académico - Sistema de Rescate y Adopción Animal</p>
+    </footer>
+
+</body>
+</html>
